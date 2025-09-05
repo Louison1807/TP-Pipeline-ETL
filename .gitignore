@@ -5,3 +5,6 @@ airflow.db
 data/
 simple_auth_manager_passwords.json.generated
 logs/
+/home/bien/mon_projet_airflow/ecommerce-analytics/etl-python-airflow-bb1330892aa8.json
+*.json
+*.db
